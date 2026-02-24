@@ -1,0 +1,215 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    background-image: url(/assets/css/imagen/crochet.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+
+}
+
+.titulo {
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: center;
+    position: relative;
+    padding-top: 30px;
+}
+
+.titulo1 a {
+    color: white;
+    text-decoration: none;
+}
+
+.titulo a h1 {
+    font-size: 80px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.titulo1 p {
+    font-size: 25px;
+    max-width: 700px;
+    margin: 0 auto;
+    color: whitesmoke;
+    margin: 0 auto 15px auto;
+}
+
+.menu1 {
+    padding: 20px 0 30px 0;
+    padding-top: 10px;
+}
+
+.menu1 ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.menu1 a {
+    text-decoration: none;
+    color: whitesmoke;
+    font-size: 30px;
+    letter-spacing: 2px;
+    font-family: 'Playfair Display', serif;
+    padding: 10px 25px;
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(5px);
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.menu1 a:hover {
+    color: whitesmoke;
+    border-bottom: 3px solid black;
+    
+}
+
+/* --- ESTILOS PARA EL CONTENEDOR PRINCIPAL --- */
+.contenedor-principal {
+    flex: 1; 
+    padding: 40px 20px;
+}
+
+/* --- ESTILOS DEL CARRUSEL (TARJETAS) --- */
+.destacados h2 {
+    text-align: center;
+    font-size: 40px;
+    color: whitesmoke; 
+    margin-bottom: 30px;
+}
+
+.carrusel {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap; 
+}
+
+.tarjeta {
+    background-color: rgba(255, 255, 255, 0.8); /* Blanco translúcido para que se vea el fondo */
+    padding: 20px;
+    border-radius: 15px; /* Bordes redondeados para suavidad */
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* Sombra suave para que "flote" */
+    border: none;
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10px;
+    background-color: transparent;
+    display: block;
+}
+
+.tarjeta h3 {
+    color: #8d6e63;
+    margin-bottom: 10px;
+}
+
+.boton-ver {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #dcb0ab; 
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+.boton-ver:hover {
+    background-color: #c59792; 
+}
+
+/* --- ESTILOS DEL NEWSLETTER --- */
+.newsletter {
+    margin-top: 60px;
+    display: flex;
+    justify-content: center;
+}
+
+.newsletter-box {
+    background-color: linen; 
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    max-width: 600px;
+    border: 1px solid darkgray;
+
+}
+
+.newsletter-box h3 {
+    font-size: 28px;
+    color: brown;
+    margin-bottom: 15px;
+}
+
+.newsletter-box input {
+    padding: 12px 20px;
+    width: 70%;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    outline: none;
+}
+
+.boton-enviar {
+    padding: 12px 25px;
+    background-color: brown; 
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: 0.3s;
+}
+
+.boton-enviar:hover {
+    background-color: burlywood;
+}
+
+.footer {
+    color: black;
+    text-align: center;
+    padding: 20px 10px;
+    position: static;
+    margin-top: auto;
+}
+.footer p {
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+@media(max-width: 992px){
+    main{
+        flex-direction: column;
+        align-items: center;
+    }
+}
+@media(max-width: 600px){
+    nav ul{
+        display: none;
+    }
+}
