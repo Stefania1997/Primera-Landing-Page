@@ -213,3 +213,116 @@ body {
         display: none;
     }
 }
+.contenido {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    flex: 1;
+}
+
+.proyecto-detalle h2 {
+    text-align: center;
+    color: #5d4037;
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+/* --- GRID SUPERIOR (LOS DOS CUADROS) --- */
+.proyecto-contenedor {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-bottom: 30px;
+    align-items: stretch; /* Mismo tamaño de alto para ambos */
+}
+
+.imagenes-proyecto, .diccionario-puntos {
+    background: white !important; 
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.imagenes-proyecto img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* --- DICCIONARIO Y MATERIALES --- */
+.diccionario-puntos h3, .materiales-recomendados h3 {
+    color: #5d4037;
+    margin-bottom: 15px;
+}
+
+.puntos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: 15px;
+}
+
+.punto {
+    background: #fdf6f0;
+    padding: 18px;
+    border-radius: 15px;
+    font-size: 16px;
+    text-align: center;
+    line-height: 1.5;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    transition: transform 0.2 ease;
+}
+
+.materiales-recomendados ul {
+    list-style: none;
+    padding-left: 5px;
+}
+
+.materiales-recomendados li {
+    margin-bottom: 8px;
+}
+
+/* --- SECCIÓN INFERIOR (TALLAS Y PASO A PASO) --- */
+.instrucciones-tallas {
+    background: white !important;
+    width: 100%;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.contenedor-tallas table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.contenedor-tallas th {
+    background-color: #dcb0ab;
+    color: white;
+    padding: 12px;
+}
+
+.contenedor-tallas td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+.paso-a-paso {
+    margin-top: 40px;
+    padding: 30px;
+    background: #fffafa;
+    border-left: 6px solid #dcb0ab;
+    border-radius: 10px;
+    line-height: 1.7;
+}
+
+.paso-a-paso ol {
+    padding-left: 20px;
+}
+
+.paso-a-paso li {
+    margin-bottom: 15px;
+    font-size: 16px;
+}
